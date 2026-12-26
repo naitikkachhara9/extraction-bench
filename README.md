@@ -2,7 +2,7 @@
 
 Compare two or more extraction systems against the same document labels. Inspect the exact fields that changed, distinguish broken output from incorrect values, and count failed attempts in cost.
 
-Use Python 3.12. The recorded comparison, routing lab and Q-learning experiment run offline after installation.
+Use Python 3.12. All dashboard pages and tests run offline after installation.
 
 ```bash
 python3.12 -m venv .venv
@@ -46,6 +46,12 @@ In a run with training seed 42, all three policies received the same 2,000 held-
 | Q-learning | 1,774 | 41 | 185 | $36.774 | 5.965 |
 
 Use `--save new-table.json` to save the table, settings, learning curve and metrics. Use `--export new-attempts.json` for paired test records compatible with `benchmark.py`. Both flags require a new filename.
+
+## Six real quarterly statements
+
+Open **Real filings** in the sidebar, or run `python filings.py`. This replays the recorded Result Beautifier extractions and Gemini retries. No keys or PDFs are needed. To recompute the routing decisions from a saved model, run `python filings.py --table new-table.json`.
+
+After at most one retry, the learned route matched 213 of 216 reference values. The rule-based route matched 210. All three additional matches were Tata Consumer profit figures. Each policy accepted the same three filings. Stronger-model requests returned service errors, so the full paths are incomplete. [Read the protocol, failure log and limitations](REAL_FILINGS.md).
 
 ## Recorded comparison
 

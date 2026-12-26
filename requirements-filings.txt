@@ -1,0 +1,7 @@
+# Only needed to rebuild the six-file study from the local archive.
+-r requirements.txt
+pypdfium2==5.16.0
+google-genai==2.34.0
+pillow>=10
+pandas>=2.2,<4
+jsonschema>=4.20,<5

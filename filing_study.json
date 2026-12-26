@@ -1,0 +1,1396 @@
+{
+  "snapshot_sha256": "c5a4b17ab4e7355e15ab718c04629be5c47cc61602aebefa87074621bb17bb11",
+  "cases": [
+    {
+      "id": "Britannia",
+      "company": "Britannia",
+      "url": "https://media.britannia.co.in/Unaudited_Consolidated_Financial_Results_30_06_2025_39b4a39a66.pdf",
+      "page": 1,
+      "pdf_sha256": "5f6f34ecedf86088d6c1aecfc6651e391aa57ef51bbcdb67116b8b27936c8c78",
+      "image_sha256": "135afa30fb0c8c73c74a5fe3d3c79e8c0cc7e3e701aa5f24e16be878b5cce431",
+      "batch": "Development",
+      "unit": "crores",
+      "dates": [
+        "2025-06-30",
+        "2025-03-31",
+        "2024-06-30"
+      ],
+      "flags": {
+        "blurry": 0,
+        "unusual_layout": 0
+      },
+      "reads": {
+        "initial": {
+          "id": "initial",
+          "model": "gemini-3.5-flash-lite",
+          "latency_ms": null,
+          "tokens": null,
+          "fields": {
+            "Q1FY26/revenue": "4622.22",
+            "Q4FY25/revenue": "4432.19",
+            "Q1FY25/revenue": "4250.29",
+            "Q1FY26/other_income": "57.01",
+            "Q4FY25/other_income": "63.02",
+            "Q1FY25/other_income": "55.61",
+            "Q1FY26/total_income": "4679.23",
+            "Q4FY25/total_income": "4495.21",
+            "Q1FY25/total_income": "4305.90",
+            "Q1FY26/materials": "2550.87",
+            "Q4FY25/materials": "2439.63",
+            "Q1FY25/materials": "2211.87",
+            "Q1FY26/purchases": "206.80",
+            "Q4FY25/purchases": "206.27",
+            "Q1FY25/purchases": "190.34",
+            "Q1FY26/inventory": "1.43",
+            "Q4FY25/inventory": "9.04",
+            "Q1FY25/inventory": "3.20",
+            "Q1FY26/employees": "241.86",
+            "Q4FY25/employees": "164.51",
+            "Q1FY25/employees": "201.95",
+            "Q1FY26/finance": "26.15",
+            "Q4FY25/finance": "30.65",
+            "Q1FY25/finance": "28.95",
+            "Q1FY26/depreciation": "82.04",
+            "Q4FY25/depreciation": "80.96",
+            "Q1FY25/depreciation": "73.93",
+            "Q1FY26/expenses": "3973.36",
+            "Q4FY25/expenses": "3738.63",
+            "Q1FY25/expenses": "3599.51",
+            "Q1FY26/pbt": "701.02",
+            "Q4FY25/pbt": "751.93",
+            "Q1FY25/pbt": "681.10",
+            "Q1FY26/pat": "520.13",
+            "Q4FY25/pat": "559.13",
+            "Q1FY25/pat": "504.88"
+          },
+          "issues": [],
+          "missing_rows": [],
+          "checks": {
+            "missing": 0,
+            "schema_valid": 1,
+            "unbalanced": 0
+          }
+        }
+      },
+      "unavailable": {},
+      "routes": {
+        "One pass": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "ACCEPT"
+          }
+        ],
+        "Retry rules": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "ACCEPT"
+          }
+        ],
+        "Q-learning": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "ACCEPT",
+            "q": {
+              "REVIEW": -5.5705,
+              "ACCEPT": 8.4238,
+              "CHANGE_PROMPT": 6.8843,
+              "UPGRADE": 6.7526
+            }
+          }
+        ]
+      },
+      "expected": {
+        "Q1FY26/revenue": "4622.22",
+        "Q4FY25/revenue": "4432.19",
+        "Q1FY25/revenue": "4250.29",
+        "Q1FY26/other_income": "57.01",
+        "Q4FY25/other_income": "63.02",
+        "Q1FY25/other_income": "55.61",
+        "Q1FY26/total_income": "4679.23",
+        "Q4FY25/total_income": "4495.21",
+        "Q1FY25/total_income": "4305.90",
+        "Q1FY26/materials": "2550.87",
+        "Q4FY25/materials": "2439.63",
+        "Q1FY25/materials": "2211.87",
+        "Q1FY26/purchases": "206.80",
+        "Q4FY25/purchases": "206.27",
+        "Q1FY25/purchases": "190.34",
+        "Q1FY26/inventory": "1.43",
+        "Q4FY25/inventory": "9.04",
+        "Q1FY25/inventory": "3.20",
+        "Q1FY26/employees": "241.86",
+        "Q4FY25/employees": "164.51",
+        "Q1FY25/employees": "201.95",
+        "Q1FY26/finance": "26.15",
+        "Q4FY25/finance": "30.65",
+        "Q1FY25/finance": "28.95",
+        "Q1FY26/depreciation": "82.04",
+        "Q4FY25/depreciation": "80.96",
+        "Q1FY25/depreciation": "73.93",
+        "Q1FY26/expenses": "3973.36",
+        "Q4FY25/expenses": "3738.63",
+        "Q1FY25/expenses": "3599.51",
+        "Q1FY26/pbt": "701.02",
+        "Q4FY25/pbt": "751.93",
+        "Q1FY25/pbt": "681.10",
+        "Q1FY26/pat": "520.13",
+        "Q4FY25/pat": "559.13",
+        "Q1FY25/pat": "504.88"
+      }
+    },
+    {
+      "id": "Asian-Paints",
+      "company": "Asian Paints",
+      "url": "https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/announcements-pdfs/2025-2026/Outcome-of-Board-Meeting-in-accordance-with-the-SEBI-Listing-Obligations-and-Disclosure-Requirements-Regulations-2015-Financial-Results.pdf",
+      "page": 11,
+      "pdf_sha256": "762e5d6f8a659fa4b3476eadf7c9f38669b57d8d9fd74866de44b6c4aae068e9",
+      "image_sha256": "581cd8fa28b47d498ce7c897e619e51a7fb2542477270a1d5fdf41020d948807",
+      "batch": "Development",
+      "unit": "crores",
+      "dates": [
+        "2025-06-30",
+        "2025-03-31",
+        "2024-06-30"
+      ],
+      "flags": {
+        "blurry": 0,
+        "unusual_layout": 0
+      },
+      "reads": {
+        "initial": {
+          "id": "initial",
+          "model": "gemini-3.5-flash-lite",
+          "latency_ms": null,
+          "tokens": null,
+          "fields": {
+            "Q1FY26/revenue": "8938.55",
+            "Q4FY25/revenue": "8358.91",
+            "Q1FY25/revenue": "8969.73",
+            "Q1FY26/other_income": "192.79",
+            "Q4FY25/other_income": "99.85",
+            "Q1FY25/other_income": "156.21",
+            "Q1FY26/total_income": "9131.34",
+            "Q4FY25/total_income": "8458.76",
+            "Q1FY25/total_income": "9125.94",
+            "Q1FY26/materials": "4003.55",
+            "Q4FY25/materials": "3892.26",
+            "Q1FY25/materials": "4079.44",
+            "Q1FY26/purchases": "918.21",
+            "Q4FY25/purchases": "957.18",
+            "Q1FY25/purchases": "954.25",
+            "Q1FY26/inventory": "201.29",
+            "Q4FY25/inventory": "-162.93",
+            "Q1FY25/inventory": "120.88",
+            "Q1FY26/employees": "702.96",
+            "Q4FY25/employees": "631.46",
+            "Q1FY25/employees": "674.22",
+            "Q1FY26/finance": "44.50",
+            "Q4FY25/finance": "52.79",
+            "Q1FY25/finance": "55.38",
+            "Q1FY26/depreciation": "300.87",
+            "Q4FY25/depreciation": "301.10",
+            "Q1FY25/depreciation": "227.70",
+            "Q1FY26/expenses": "7658.95",
+            "Q4FY25/expenses": "7276.60",
+            "Q1FY25/expenses": "7559.04",
+            "Q1FY26/pbt": "1508.71",
+            "Q4FY25/pbt": "1022.25",
+            "Q1FY25/pbt": "1603.62",
+            "Q1FY26/pat": "1117.05",
+            "Q4FY25/pat": "700.83",
+            "Q1FY25/pat": "1186.79"
+          },
+          "issues": [],
+          "missing_rows": [],
+          "checks": {
+            "missing": 0,
+            "schema_valid": 1,
+            "unbalanced": 0
+          }
+        }
+      },
+      "unavailable": {},
+      "routes": {
+        "One pass": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "ACCEPT"
+          }
+        ],
+        "Retry rules": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "ACCEPT"
+          }
+        ],
+        "Q-learning": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "ACCEPT",
+            "q": {
+              "REVIEW": -5.5705,
+              "ACCEPT": 8.4238,
+              "CHANGE_PROMPT": 6.8843,
+              "UPGRADE": 6.7526
+            }
+          }
+        ]
+      },
+      "expected": {
+        "Q1FY26/revenue": "8938.55",
+        "Q4FY25/revenue": "8358.91",
+        "Q1FY25/revenue": "8969.73",
+        "Q1FY26/other_income": "192.79",
+        "Q4FY25/other_income": "99.85",
+        "Q1FY25/other_income": "156.21",
+        "Q1FY26/total_income": "9131.34",
+        "Q4FY25/total_income": "8458.76",
+        "Q1FY25/total_income": "9125.94",
+        "Q1FY26/materials": "4003.55",
+        "Q4FY25/materials": "3892.26",
+        "Q1FY25/materials": "4079.44",
+        "Q1FY26/purchases": "918.21",
+        "Q4FY25/purchases": "957.18",
+        "Q1FY25/purchases": "954.25",
+        "Q1FY26/inventory": "201.29",
+        "Q4FY25/inventory": "-162.93",
+        "Q1FY25/inventory": "120.88",
+        "Q1FY26/employees": "702.96",
+        "Q4FY25/employees": "631.46",
+        "Q1FY25/employees": "674.22",
+        "Q1FY26/finance": "44.50",
+        "Q4FY25/finance": "52.79",
+        "Q1FY25/finance": "55.38",
+        "Q1FY26/depreciation": "300.87",
+        "Q4FY25/depreciation": "301.10",
+        "Q1FY25/depreciation": "227.70",
+        "Q1FY26/expenses": "7658.95",
+        "Q4FY25/expenses": "7276.60",
+        "Q1FY25/expenses": "7559.04",
+        "Q1FY26/pbt": "1508.71",
+        "Q4FY25/pbt": "1022.25",
+        "Q1FY25/pbt": "1603.62",
+        "Q1FY26/pat": "1117.05",
+        "Q4FY25/pat": "700.83",
+        "Q1FY25/pat": "1186.79"
+      }
+    },
+    {
+      "id": "Maruti-Suzuki",
+      "company": "Maruti Suzuki",
+      "url": "https://www.marutisuzuki.com/content/dam/arena-eds/corporate/pdf/company-reports/2026-2027/unaudited-financial-results-for-the-quarter-ended-30th-september-2026.pdf",
+      "page": 5,
+      "pdf_sha256": "1c395486f688e2fbe3d84e4d9049e9e1440f6026a5f727498c48175fedd950de",
+      "image_sha256": "718e659129960129984788641ea48c99945a6f7002ad13f5ebef0dab4e0a828d",
+      "batch": "Development",
+      "unit": "millions",
+      "dates": [
+        "2026-09-30",
+        "2026-06-30",
+        "2025-09-30"
+      ],
+      "flags": {
+        "blurry": 0,
+        "unusual_layout": 0
+      },
+      "reads": {
+        "initial": {
+          "id": "initial",
+          "model": "gemini-3.5-flash-lite",
+          "latency_ms": null,
+          "tokens": null,
+          "fields": {
+            "Q2FY27/revenue": "53355.50",
+            "Q1FY27/revenue": "52469.80",
+            "Q2FY26/revenue": "42344.20",
+            "Q2FY27/other_income": "413.60",
+            "Q1FY27/other_income": "1874.00",
+            "Q2FY26/other_income": "946.20",
+            "Q2FY27/total_income": "53769.10",
+            "Q1FY27/total_income": "54343.80",
+            "Q2FY26/total_income": "43290.40",
+            "Q2FY27/materials": "37488.50",
+            "Q1FY27/materials": "32013.20",
+            "Q2FY26/materials": "25324.20",
+            "Q2FY27/purchases": "5941.00",
+            "Q1FY27/purchases": "5439.10",
+            "Q2FY26/purchases": "6682.00",
+            "Q2FY27/inventory": "-2839.20",
+            "Q1FY27/inventory": "2901.90",
+            "Q2FY26/inventory": "-1547.20",
+            "Q2FY27/employees": "2350.50",
+            "Q1FY27/employees": "2463.80",
+            "Q2FY26/employees": "2052.20",
+            "Q2FY27/finance": "67.70",
+            "Q1FY27/finance": "63.50",
+            "Q2FY26/finance": "57.20",
+            "Q2FY27/depreciation": "1959.90",
+            "Q1FY27/depreciation": "1780.30",
+            "Q2FY26/depreciation": "1703.00",
+            "Q2FY27/expenses": "50619.00",
+            "Q1FY27/expenses": "50000.30",
+            "Q2FY26/expenses": "39018.40",
+            "Q2FY27/pbt": "3219.10",
+            "Q1FY27/pbt": "4441.20",
+            "Q2FY26/pbt": "4339.30",
+            "Q2FY27/pat": "2466.10",
+            "Q1FY27/pat": "3446.90",
+            "Q2FY26/pat": "3349.00"
+          },
+          "issues": [],
+          "missing_rows": [],
+          "checks": {
+            "missing": 0,
+            "schema_valid": 1,
+            "unbalanced": 0
+          }
+        }
+      },
+      "unavailable": {},
+      "routes": {
+        "One pass": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "ACCEPT"
+          }
+        ],
+        "Retry rules": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "ACCEPT"
+          }
+        ],
+        "Q-learning": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "ACCEPT",
+            "q": {
+              "REVIEW": -5.5705,
+              "ACCEPT": 8.4238,
+              "CHANGE_PROMPT": 6.8843,
+              "UPGRADE": 6.7526
+            }
+          }
+        ]
+      },
+      "expected": {
+        "Q2FY27/revenue": "53355.50",
+        "Q1FY27/revenue": "52469.80",
+        "Q2FY26/revenue": "42344.20",
+        "Q2FY27/other_income": "413.60",
+        "Q1FY27/other_income": "1874.00",
+        "Q2FY26/other_income": "946.20",
+        "Q2FY27/total_income": "53769.10",
+        "Q1FY27/total_income": "54343.80",
+        "Q2FY26/total_income": "43290.40",
+        "Q2FY27/materials": "37488.50",
+        "Q1FY27/materials": "32013.20",
+        "Q2FY26/materials": "25324.20",
+        "Q2FY27/purchases": "5941.00",
+        "Q1FY27/purchases": "5439.10",
+        "Q2FY26/purchases": "6682.00",
+        "Q2FY27/inventory": "-2839.20",
+        "Q1FY27/inventory": "2901.90",
+        "Q2FY26/inventory": "-1547.20",
+        "Q2FY27/employees": "2350.50",
+        "Q1FY27/employees": "2463.80",
+        "Q2FY26/employees": "2052.20",
+        "Q2FY27/finance": "67.70",
+        "Q1FY27/finance": "63.50",
+        "Q2FY26/finance": "57.20",
+        "Q2FY27/depreciation": "1959.90",
+        "Q1FY27/depreciation": "1780.30",
+        "Q2FY26/depreciation": "1703.00",
+        "Q2FY27/expenses": "50619.00",
+        "Q1FY27/expenses": "50000.30",
+        "Q2FY26/expenses": "39018.40",
+        "Q2FY27/pbt": "3219.10",
+        "Q1FY27/pbt": "4441.20",
+        "Q2FY26/pbt": "4339.30",
+        "Q2FY27/pat": "2466.10",
+        "Q1FY27/pat": "3446.90",
+        "Q2FY26/pat": "3349.00"
+      }
+    },
+    {
+      "id": "tata-consumer",
+      "company": "Tata Consumer Products",
+      "url": "https://www.tataconsumer.com/sites/g/files/gfwrlq316/files/2025-11/INTIMATION_OF_FINANCIAL_RESULTS_Q2_FY2025_26_0.pdf",
+      "page": 12,
+      "pdf_sha256": "13125d43a15a68bd67b2d9f80f8cd60b925e2b6118fe76c7ededd244e3d64f3d",
+      "image_sha256": "f86ebfb09075ebca5832701d44a316a97c8b7bc73b31b083821810297eea9ace",
+      "batch": "Follow-up",
+      "unit": "crores",
+      "dates": [
+        "2025-09-30",
+        "2025-06-30",
+        "2024-09-30"
+      ],
+      "flags": {
+        "blurry": 0,
+        "unusual_layout": 0
+      },
+      "reads": {
+        "initial": {
+          "id": "initial",
+          "model": "gemini-3.5-flash-lite",
+          "latency_ms": null,
+          "tokens": null,
+          "fields": {
+            "Q2FY26/revenue": "4965.90",
+            "Q1FY26/revenue": "4778.91",
+            "Q2FY25/revenue": "4214.45",
+            "Q2FY26/other_income": "38.01",
+            "Q1FY26/other_income": "41.17",
+            "Q2FY25/other_income": "45.97",
+            "Q2FY26/total_income": "5003.91",
+            "Q1FY26/total_income": "4820.08",
+            "Q2FY25/total_income": "4260.42",
+            "Q2FY26/materials": "1984.40",
+            "Q1FY26/materials": "2036.70",
+            "Q2FY25/materials": "1641.37",
+            "Q2FY26/purchases": "957.46",
+            "Q1FY26/purchases": "946.88",
+            "Q2FY25/purchases": "838.25",
+            "Q2FY26/inventory": "-65.53",
+            "Q1FY26/inventory": "-120.88",
+            "Q2FY25/inventory": "-102.74",
+            "Q2FY26/employees": "406.70",
+            "Q1FY26/employees": "385.64",
+            "Q2FY25/employees": "363.54",
+            "Q2FY26/finance": "33.23",
+            "Q1FY26/finance": "33.76",
+            "Q2FY25/finance": "98.69",
+            "Q2FY26/depreciation": "153.28",
+            "Q1FY26/depreciation": "148.93",
+            "Q2FY25/depreciation": "149.33",
+            "Q2FY26/expenses": "4480.63",
+            "Q1FY26/expenses": "4354.66",
+            "Q2FY25/expenses": "3836.18",
+            "Q2FY26/pbt": "523.28",
+            "Q1FY26/pbt": "465.42",
+            "Q2FY25/pbt": "397.07",
+            "Q2FY26/pat": "397.05",
+            "Q1FY26/pat": "346.44",
+            "Q2FY25/pat": "359.34"
+          },
+          "issues": [
+            "Q2FY26 · PBT differs by ₹+9.46 crore.",
+            "Q2FY26 · Net profit differs by ₹+261.92 crore.",
+            "Q1FY26 · PBT differs by ₹-14.69 crore.",
+            "Q1FY26 · Net profit differs by ₹+223.27 crore.",
+            "Q2FY25 · PBT differs by ₹+62.21 crore.",
+            "Q2FY25 · Net profit differs by ₹+137.67 crore."
+          ],
+          "missing_rows": [],
+          "checks": {
+            "missing": 0,
+            "schema_valid": 1,
+            "unbalanced": 1
+          }
+        },
+        "initial/TARGETED_RETRY": {
+          "id": "initial/TARGETED_RETRY",
+          "request": "3907c844ed2e9c79e95e9688df12196c3e8d98092eb692faa628a624b0c7e56e",
+          "model": "gemini-3.5-flash-lite",
+          "latency_ms": 6254,
+          "tokens": 2525,
+          "input_tokens": 1664,
+          "output_tokens": 861,
+          "model_version": "gemini-3.5-flash-lite",
+          "fields": {
+            "Q2FY26/revenue": "4965.90",
+            "Q1FY26/revenue": "4778.91",
+            "Q2FY25/revenue": "4214.45",
+            "Q2FY26/other_income": "38.01",
+            "Q1FY26/other_income": "41.17",
+            "Q2FY25/other_income": "45.97",
+            "Q2FY26/total_income": "5003.91",
+            "Q1FY26/total_income": "4820.08",
+            "Q2FY25/total_income": "4260.42",
+            "Q2FY26/materials": "1984.40",
+            "Q1FY26/materials": "2036.70",
+            "Q2FY25/materials": "1641.37",
+            "Q2FY26/purchases": "957.46",
+            "Q1FY26/purchases": "946.88",
+            "Q2FY25/purchases": "838.25",
+            "Q2FY26/inventory": "-65.53",
+            "Q1FY26/inventory": "-120.88",
+            "Q2FY25/inventory": "-102.74",
+            "Q2FY26/employees": "406.70",
+            "Q1FY26/employees": "385.64",
+            "Q2FY25/employees": "363.54",
+            "Q2FY26/finance": "33.23",
+            "Q1FY26/finance": "33.76",
+            "Q2FY25/finance": "98.69",
+            "Q2FY26/depreciation": "153.28",
+            "Q1FY26/depreciation": "148.93",
+            "Q2FY25/depreciation": "149.33",
+            "Q2FY26/expenses": "4480.63",
+            "Q1FY26/expenses": "4354.66",
+            "Q2FY25/expenses": "3836.18",
+            "Q2FY26/pbt": "523.28",
+            "Q1FY26/pbt": "465.42",
+            "Q2FY25/pbt": "397.07",
+            "Q2FY26/pat": "397.05",
+            "Q1FY26/pat": "346.44",
+            "Q2FY25/pat": "359.34"
+          },
+          "issues": [
+            "Q2FY26 · PBT differs by ₹+9.46 crore.",
+            "Q2FY26 · Net profit differs by ₹+261.92 crore.",
+            "Q1FY26 · PBT differs by ₹-14.69 crore.",
+            "Q1FY26 · Net profit differs by ₹+223.27 crore.",
+            "Q2FY25 · PBT differs by ₹+62.21 crore.",
+            "Q2FY25 · Net profit differs by ₹+137.67 crore."
+          ],
+          "missing_rows": [],
+          "checks": {
+            "missing": 0,
+            "schema_valid": 1,
+            "unbalanced": 1
+          }
+        },
+        "initial/CHANGE_PROMPT": {
+          "id": "initial/CHANGE_PROMPT",
+          "request": "06f7e800e719612ba8ba0e18bcdb989618e9a5292b54a90adc929c6b0613ba20",
+          "model": "gemini-3.5-flash-lite",
+          "latency_ms": 6684,
+          "tokens": 3054,
+          "input_tokens": 1683,
+          "output_tokens": 1371,
+          "model_version": "gemini-3.5-flash-lite",
+          "fields": {
+            "Q2FY26/revenue": "4965.90",
+            "Q1FY26/revenue": "4778.91",
+            "Q2FY25/revenue": "4214.45",
+            "Q2FY26/other_income": "38.01",
+            "Q1FY26/other_income": "41.17",
+            "Q2FY25/other_income": "45.97",
+            "Q2FY26/total_income": "5003.91",
+            "Q1FY26/total_income": "4820.08",
+            "Q2FY25/total_income": "4260.42",
+            "Q2FY26/materials": "1984.40",
+            "Q1FY26/materials": "2036.70",
+            "Q2FY25/materials": "1641.37",
+            "Q2FY26/purchases": "957.46",
+            "Q1FY26/purchases": "946.88",
+            "Q2FY25/purchases": "838.25",
+            "Q2FY26/inventory": "-65.53",
+            "Q1FY26/inventory": "-120.88",
+            "Q2FY25/inventory": "-102.74",
+            "Q2FY26/employees": "406.70",
+            "Q1FY26/employees": "385.64",
+            "Q2FY25/employees": "363.54",
+            "Q2FY26/finance": "33.23",
+            "Q1FY26/finance": "33.76",
+            "Q2FY25/finance": "98.69",
+            "Q2FY26/depreciation": "153.28",
+            "Q1FY26/depreciation": "148.93",
+            "Q2FY25/depreciation": "149.33",
+            "Q2FY26/expenses": "4480.63",
+            "Q1FY26/expenses": "4354.66",
+            "Q2FY25/expenses": "3836.18",
+            "Q2FY26/pbt": "523.28",
+            "Q1FY26/pbt": "465.42",
+            "Q2FY25/pbt": "397.07",
+            "Q2FY26/pat": "406.51",
+            "Q1FY26/pat": "331.75",
+            "Q2FY25/pat": "367.21"
+          },
+          "issues": [
+            "Q2FY26 · PBT differs by ₹+9.46 crore.",
+            "Q2FY26 · Net profit differs by ₹+252.46 crore.",
+            "Q1FY26 · PBT differs by ₹-14.69 crore.",
+            "Q1FY26 · Net profit differs by ₹+237.96 crore.",
+            "Q2FY25 · PBT differs by ₹+62.21 crore.",
+            "Q2FY25 · Net profit differs by ₹+129.80 crore."
+          ],
+          "missing_rows": [],
+          "checks": {
+            "missing": 0,
+            "schema_valid": 1,
+            "unbalanced": 1
+          }
+        }
+      },
+      "unavailable": {
+        "initial/TARGETED_RETRY/UPGRADE": "d74ba4b00974d62e8c6aed029a6c9f7bf84387a273db1ce33bf4d59ae37c99dc",
+        "initial/CHANGE_PROMPT/UPGRADE": "d74ba4b00974d62e8c6aed029a6c9f7bf84387a273db1ce33bf4d59ae37c99dc"
+      },
+      "routes": {
+        "One pass": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "REVIEW"
+          }
+        ],
+        "Retry rules": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "TARGETED_RETRY"
+          },
+          {
+            "read": "initial/TARGETED_RETRY",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 1,
+              "last_read": 1
+            },
+            "action": "UPGRADE"
+          }
+        ],
+        "Q-learning": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "CHANGE_PROMPT",
+            "q": {
+              "REVIEW": -5.5756,
+              "TARGETED_RETRY": 6.7687,
+              "CHANGE_PROMPT": 6.9669,
+              "UPGRADE": 6.656
+            }
+          },
+          {
+            "read": "initial/CHANGE_PROMPT",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 0,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 1,
+              "last_read": 2
+            },
+            "action": "UPGRADE",
+            "q": {
+              "REVIEW": -4.6564,
+              "TARGETED_RETRY": 2.155,
+              "CHANGE_PROMPT": 4.0396,
+              "UPGRADE": 6.5907
+            }
+          }
+        ]
+      },
+      "expected": {
+        "Q2FY26/revenue": "4965.90",
+        "Q1FY26/revenue": "4778.91",
+        "Q2FY25/revenue": "4214.45",
+        "Q2FY26/other_income": "38.01",
+        "Q1FY26/other_income": "41.17",
+        "Q2FY25/other_income": "45.97",
+        "Q2FY26/total_income": "5003.91",
+        "Q1FY26/total_income": "4820.08",
+        "Q2FY25/total_income": "4260.42",
+        "Q2FY26/materials": "1984.40",
+        "Q1FY26/materials": "2036.70",
+        "Q2FY25/materials": "1641.37",
+        "Q2FY26/purchases": "957.46",
+        "Q1FY26/purchases": "946.88",
+        "Q2FY25/purchases": "838.25",
+        "Q2FY26/inventory": "-65.53",
+        "Q1FY26/inventory": "-120.88",
+        "Q2FY25/inventory": "-102.74",
+        "Q2FY26/employees": "406.70",
+        "Q1FY26/employees": "385.64",
+        "Q2FY25/employees": "363.54",
+        "Q2FY26/finance": "33.23",
+        "Q1FY26/finance": "33.76",
+        "Q2FY25/finance": "98.69",
+        "Q2FY26/depreciation": "153.28",
+        "Q1FY26/depreciation": "148.93",
+        "Q2FY25/depreciation": "149.33",
+        "Q2FY26/expenses": "4480.63",
+        "Q1FY26/expenses": "4354.66",
+        "Q2FY25/expenses": "3836.18",
+        "Q2FY26/pbt": "523.28",
+        "Q1FY26/pbt": "465.42",
+        "Q2FY25/pbt": "397.07",
+        "Q2FY26/pat": "406.51",
+        "Q1FY26/pat": "331.75",
+        "Q2FY25/pat": "367.21"
+      }
+    },
+    {
+      "id": "itc",
+      "company": "ITC",
+      "url": "https://bsmedia.business-standard.com/_media/bs/data/announcements/bse/30102025/034b3483-cc42-48b8-9caa-27f962f6b8ca.pdf",
+      "page": 10,
+      "pdf_sha256": "caebfa5858812fa4f6d45ad869f93c7ba98d7df271ff8d184cfd95c7e4fffc9a",
+      "image_sha256": "fdd3e4113be75aba6d736d9b2c39b5d0ebfae400997dfc13cbde99b997cd074c",
+      "batch": "Follow-up",
+      "unit": "crores",
+      "dates": [
+        "2025-09-30",
+        "2024-09-30",
+        "2025-06-30"
+      ],
+      "flags": {
+        "blurry": 0,
+        "unusual_layout": 1
+      },
+      "reads": {
+        "initial": {
+          "id": "initial",
+          "model": "gemini-3.5-flash-lite",
+          "latency_ms": null,
+          "tokens": null,
+          "fields": {
+            "Q2FY26/revenue": "21255.86",
+            "Q2FY25/revenue": "21536.38",
+            "Q1FY26/revenue": "23129.35",
+            "Q2FY26/other_income": "584.40",
+            "Q2FY25/other_income": "610.87",
+            "Q1FY26/other_income": "682.21",
+            "Q2FY26/total_income": "21840.26",
+            "Q2FY25/total_income": "22147.25",
+            "Q1FY26/total_income": "23811.56",
+            "Q2FY26/materials": "6577.45",
+            "Q2FY25/materials": "6122.83",
+            "Q1FY26/materials": "6238.30",
+            "Q2FY26/purchases": "1565.71",
+            "Q2FY25/purchases": "1585.53",
+            "Q1FY26/purchases": "3894.19",
+            "Q2FY26/inventory": "-1.74",
+            "Q2FY25/inventory": "1357.65",
+            "Q1FY26/inventory": "97.99",
+            "Q2FY26/employees": "1654.49",
+            "Q2FY25/employees": "1464.87",
+            "Q1FY26/employees": "1675.85",
+            "Q2FY26/finance": "20.05",
+            "Q2FY25/finance": "14.73",
+            "Q1FY26/finance": "16.47",
+            "Q2FY26/depreciation": "434.80",
+            "Q2FY25/depreciation": "416.18",
+            "Q1FY26/depreciation": "422.96",
+            "Q2FY26/expenses": "15016.02",
+            "Q2FY25/expenses": "15415.21",
+            "Q1FY26/expenses": "16752.31",
+            "Q2FY26/pbt": "6978.68",
+            "Q2FY25/pbt": "6736.19",
+            "Q1FY26/pbt": "7128.01",
+            "Q2FY26/pat": "5186.55",
+            "Q2FY25/pat": "5054.43",
+            "Q1FY26/pat": "5343.41"
+          },
+          "issues": [
+            "Q2FY26 · Total expenses differs by ₹-1754.23 crore.",
+            "Q2FY26 · PBT differs by ₹+1754.23 crore.",
+            "Q2FY26 · Net profit differs by ₹+1754.23 crore.",
+            "Q1FY26 · Total expenses differs by ₹-1634.56 crore.",
+            "Q1FY26 · PBT differs by ₹+1634.56 crore.",
+            "Q1FY26 · Net profit differs by ₹+1634.56 crore.",
+            "Q2FY25 · Total expenses differs by ₹-1546.02 crore.",
+            "Q2FY25 · PBT differs by ₹+1546.02 crore.",
+            "Q2FY25 · Net profit differs by ₹+1470.73 crore."
+          ],
+          "missing_rows": [],
+          "checks": {
+            "missing": 0,
+            "schema_valid": 1,
+            "unbalanced": 1
+          }
+        },
+        "initial/CHANGE_PROMPT": {
+          "id": "initial/CHANGE_PROMPT",
+          "request": "7a31525d59187240276d7ff8e615897caa8daa375219ad0c06d9be5404d84842",
+          "model": "gemini-3.5-flash-lite",
+          "latency_ms": 8253,
+          "tokens": 3134,
+          "input_tokens": 1683,
+          "output_tokens": 1451,
+          "model_version": "gemini-3.5-flash-lite",
+          "fields": {
+            "Q2FY26/revenue": "21255.86",
+            "Q2FY25/revenue": "21536.38",
+            "Q1FY26/revenue": "23129.35",
+            "Q2FY26/other_income": "584.40",
+            "Q2FY25/other_income": "610.87",
+            "Q1FY26/other_income": "682.21",
+            "Q2FY26/total_income": "21840.26",
+            "Q2FY25/total_income": "22147.25",
+            "Q1FY26/total_income": "23811.56",
+            "Q2FY26/materials": "6577.45",
+            "Q2FY25/materials": "6122.83",
+            "Q1FY26/materials": "6238.30",
+            "Q2FY26/purchases": "1565.71",
+            "Q2FY25/purchases": "1585.53",
+            "Q1FY26/purchases": "3894.19",
+            "Q2FY26/inventory": "-1.74",
+            "Q2FY25/inventory": "1357.65",
+            "Q1FY26/inventory": "97.99",
+            "Q2FY26/employees": "1654.49",
+            "Q2FY25/employees": "1464.87",
+            "Q1FY26/employees": "1675.85",
+            "Q2FY26/finance": "20.05",
+            "Q2FY25/finance": "14.73",
+            "Q1FY26/finance": "16.47",
+            "Q2FY26/depreciation": "434.80",
+            "Q2FY25/depreciation": "416.18",
+            "Q1FY26/depreciation": "422.96",
+            "Q2FY26/expenses": "15016.02",
+            "Q2FY25/expenses": "15415.21",
+            "Q1FY26/expenses": "16752.31",
+            "Q2FY26/pbt": "6978.68",
+            "Q2FY25/pbt": "6736.19",
+            "Q1FY26/pbt": "7128.01",
+            "Q2FY26/pat": "5186.55",
+            "Q2FY25/pat": "5054.43",
+            "Q1FY26/pat": "5343.41"
+          },
+          "issues": [
+            "Q2FY26 · Total expenses differs by ₹-1754.23 crore.",
+            "Q2FY26 · PBT differs by ₹+1754.23 crore.",
+            "Q2FY26 · Net profit differs by ₹+1754.23 crore.",
+            "Q1FY26 · Total expenses differs by ₹-1634.56 crore.",
+            "Q1FY26 · PBT differs by ₹+1634.56 crore.",
+            "Q1FY26 · Net profit differs by ₹+1634.56 crore.",
+            "Q2FY25 · Total expenses differs by ₹-1546.02 crore.",
+            "Q2FY25 · PBT differs by ₹+1546.02 crore.",
+            "Q2FY25 · Net profit differs by ₹+1470.73 crore."
+          ],
+          "missing_rows": [],
+          "checks": {
+            "missing": 0,
+            "schema_valid": 1,
+            "unbalanced": 1
+          }
+        }
+      },
+      "unavailable": {},
+      "routes": {
+        "One pass": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 1,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "REVIEW"
+          }
+        ],
+        "Retry rules": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 1,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "CHANGE_PROMPT"
+          },
+          {
+            "read": "initial/CHANGE_PROMPT",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 1,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 1,
+              "last_read": 2
+            },
+            "action": "REVIEW"
+          }
+        ],
+        "Q-learning": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 1,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "CHANGE_PROMPT",
+            "q": {
+              "REVIEW": -5.5736,
+              "TARGETED_RETRY": -5.3151,
+              "CHANGE_PROMPT": -3.7814,
+              "UPGRADE": -4.79
+            }
+          },
+          {
+            "read": "initial/CHANGE_PROMPT",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 1,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 1,
+              "last_read": 2
+            },
+            "action": "REVIEW",
+            "q": {
+              "REVIEW": -5.0,
+              "TARGETED_RETRY": -5.9565,
+              "CHANGE_PROMPT": -5.981,
+              "UPGRADE": -7.0143
+            }
+          }
+        ]
+      },
+      "expected": {
+        "Q2FY26/revenue": "21255.86",
+        "Q1FY26/revenue": "23129.35",
+        "Q2FY25/revenue": "21536.38",
+        "Q2FY26/other_income": "584.40",
+        "Q1FY26/other_income": "682.21",
+        "Q2FY25/other_income": "610.87",
+        "Q2FY26/total_income": "21840.26",
+        "Q1FY26/total_income": "23811.56",
+        "Q2FY25/total_income": "22147.25",
+        "Q2FY26/materials": "6577.45",
+        "Q1FY26/materials": "6238.30",
+        "Q2FY25/materials": "6122.83",
+        "Q2FY26/purchases": "1565.71",
+        "Q1FY26/purchases": "3894.19",
+        "Q2FY25/purchases": "1585.53",
+        "Q2FY26/inventory": "-1.74",
+        "Q1FY26/inventory": "97.99",
+        "Q2FY25/inventory": "1357.65",
+        "Q2FY26/employees": "1654.49",
+        "Q1FY26/employees": "1675.85",
+        "Q2FY25/employees": "1464.87",
+        "Q2FY26/finance": "20.05",
+        "Q1FY26/finance": "16.47",
+        "Q2FY25/finance": "14.73",
+        "Q2FY26/depreciation": "434.80",
+        "Q1FY26/depreciation": "422.96",
+        "Q2FY25/depreciation": "416.18",
+        "Q2FY26/expenses": "15016.02",
+        "Q1FY26/expenses": "16752.31",
+        "Q2FY25/expenses": "15415.21",
+        "Q2FY26/pbt": "6978.68",
+        "Q1FY26/pbt": "7128.01",
+        "Q2FY25/pbt": "6736.19",
+        "Q2FY26/pat": "5186.55",
+        "Q1FY26/pat": "5343.41",
+        "Q2FY25/pat": "5054.43"
+      }
+    },
+    {
+      "id": "hul",
+      "company": "Hindustan Unilever",
+      "url": "https://bsmedia.business-standard.com/_media/bs/data/announcements/bse/23102025/5869e86c-5ec8-4c51-9aff-adeefd944a79.pdf",
+      "page": 6,
+      "pdf_sha256": "e74b121cc2e81faf5d88cbab13ffde50d94a7e7e6393449cfb8ba2e3b7aca9c7",
+      "image_sha256": "c4c21a1983aebc7d464aeebb92aa7f60ba53fabcfd4f28fec58bd042b2b1121a",
+      "batch": "Follow-up",
+      "unit": "crores",
+      "dates": [
+        "2025-09-30",
+        "2024-09-30",
+        "2025-06-30"
+      ],
+      "flags": {
+        "blurry": 0,
+        "unusual_layout": 1
+      },
+      "reads": {
+        "initial": {
+          "id": "initial",
+          "model": "gemini-3.5-flash-lite",
+          "latency_ms": null,
+          "tokens": null,
+          "fields": {
+            "Q2FY26/revenue": "16061.00",
+            "Q2FY25/revenue": "15730.00",
+            "Q1FY26/revenue": "16313.00",
+            "Q2FY26/other_income": "147.00",
+            "Q2FY25/other_income": "219.00",
+            "Q1FY26/other_income": "201.00",
+            "Q2FY26/total_income": "16388.00",
+            "Q2FY25/total_income": "16145.00",
+            "Q1FY26/total_income": "16715.00",
+            "Q2FY26/materials": "5746.00",
+            "Q2FY25/materials": "5005.00",
+            "Q1FY26/materials": "5467.00",
+            "Q2FY26/purchases": "2353.00",
+            "Q2FY25/purchases": "2914.00",
+            "Q1FY26/purchases": "2915.00",
+            "Q2FY26/inventory": "-206.00",
+            "Q2FY25/inventory": "-210.00",
+            "Q1FY26/inventory": "-141.00",
+            "Q2FY26/employees": "750.00",
+            "Q2FY25/employees": "822.00",
+            "Q1FY26/employees": "726.00",
+            "Q2FY26/finance": "129.00",
+            "Q2FY25/finance": "110.00",
+            "Q1FY26/finance": "127.00",
+            "Q2FY26/depreciation": "358.00",
+            "Q2FY25/depreciation": "338.00",
+            "Q1FY26/depreciation": "361.00",
+            "Q2FY26/expenses": "12999.00",
+            "Q2FY25/expenses": "12581.00",
+            "Q1FY26/expenses": "13284.00",
+            "Q2FY26/pbt": "3570.00",
+            "Q2FY25/pbt": "3542.00",
+            "Q1FY26/pbt": "3303.00",
+            "Q2FY26/pat": "2694.00",
+            "Q2FY25/pat": "2595.00",
+            "Q1FY26/pat": "2768.00"
+          },
+          "issues": [
+            "Q2FY26 · fx. Unreadable amount."
+          ],
+          "missing_rows": [
+            "fx",
+            "own_use"
+          ],
+          "checks": {
+            "missing": 1,
+            "schema_valid": 0,
+            "unbalanced": 0
+          }
+        },
+        "initial/TARGETED_RETRY": {
+          "id": "initial/TARGETED_RETRY",
+          "request": "498109966238f224c5476612972c59b291cafbffe0607046a15fd28ed528f246",
+          "model": "gemini-3.5-flash-lite",
+          "latency_ms": 6126,
+          "tokens": 1893,
+          "input_tokens": 1649,
+          "output_tokens": 244,
+          "model_version": "gemini-3.5-flash-lite",
+          "fields": {
+            "Q2FY26/revenue": "16061.00",
+            "Q2FY25/revenue": "15730.00",
+            "Q1FY26/revenue": "16313.00",
+            "Q2FY26/other_income": "147.00",
+            "Q2FY25/other_income": "219.00",
+            "Q1FY26/other_income": "201.00",
+            "Q2FY26/total_income": "16388.00",
+            "Q2FY25/total_income": "16145.00",
+            "Q1FY26/total_income": "16715.00",
+            "Q2FY26/materials": "5746.00",
+            "Q2FY25/materials": "5005.00",
+            "Q1FY26/materials": "5467.00",
+            "Q2FY26/purchases": "2353.00",
+            "Q2FY25/purchases": "2914.00",
+            "Q1FY26/purchases": "2915.00",
+            "Q2FY26/inventory": "-206.00",
+            "Q2FY25/inventory": "-210.00",
+            "Q1FY26/inventory": "-141.00",
+            "Q2FY26/employees": "750.00",
+            "Q2FY25/employees": "822.00",
+            "Q1FY26/employees": "726.00",
+            "Q2FY26/finance": "129.00",
+            "Q2FY25/finance": "110.00",
+            "Q1FY26/finance": "127.00",
+            "Q2FY26/depreciation": "358.00",
+            "Q2FY25/depreciation": "338.00",
+            "Q1FY26/depreciation": "361.00",
+            "Q2FY26/expenses": "12999.00",
+            "Q2FY25/expenses": "12581.00",
+            "Q1FY26/expenses": "13284.00",
+            "Q2FY26/pbt": "3570.00",
+            "Q2FY25/pbt": "3542.00",
+            "Q1FY26/pbt": "3303.00",
+            "Q2FY26/pat": "2694.00",
+            "Q2FY25/pat": "2595.00",
+            "Q1FY26/pat": "2768.00"
+          },
+          "issues": [
+            "Q2FY26 · Total income differs by ₹-180 crore.",
+            "Q2FY26 · PBT differs by ₹-548 crore.",
+            "Q2FY26 · Net profit differs by ₹-548 crore.",
+            "Q1FY26 · Total income differs by ₹-201 crore.",
+            "Q1FY26 · PBT differs by ₹+53 crore.",
+            "Q1FY26 · Net profit differs by ₹+53 crore.",
+            "Q2FY25 · Total income differs by ₹-196 crore.",
+            "Q2FY25 · PBT differs by ₹-164 crore.",
+            "Q2FY25 · Net profit differs by ₹-164 crore."
+          ],
+          "missing_rows": [],
+          "checks": {
+            "missing": 0,
+            "schema_valid": 1,
+            "unbalanced": 1
+          }
+        }
+      },
+      "unavailable": {
+        "initial/TARGETED_RETRY/UPGRADE": "ccf4be7361b28b51b6a158f85545d61b4654c1b617ce37eb8b5beeee5ca481ea"
+      },
+      "routes": {
+        "One pass": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 1,
+              "missing": 1,
+              "schema_valid": 0,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "REVIEW"
+          }
+        ],
+        "Retry rules": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 1,
+              "missing": 1,
+              "schema_valid": 0,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "TARGETED_RETRY"
+          },
+          {
+            "read": "initial/TARGETED_RETRY",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 1,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 1,
+              "last_read": 1
+            },
+            "action": "UPGRADE"
+          }
+        ],
+        "Q-learning": [
+          {
+            "read": "initial",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 1,
+              "missing": 1,
+              "schema_valid": 0,
+              "unbalanced": 0,
+              "remaining": 2,
+              "last_read": 0
+            },
+            "action": "TARGETED_RETRY",
+            "q": {
+              "REVIEW": -5.5688,
+              "TARGETED_RETRY": 7.9531,
+              "CHANGE_PROMPT": 4.1473,
+              "UPGRADE": 5.6132
+            }
+          },
+          {
+            "read": "initial/TARGETED_RETRY",
+            "observation": {
+              "blurry": 0,
+              "unusual_layout": 1,
+              "missing": 0,
+              "schema_valid": 1,
+              "unbalanced": 1,
+              "remaining": 1,
+              "last_read": 1
+            },
+            "action": "REVIEW",
+            "q": {
+              "REVIEW": -5.0,
+              "TARGETED_RETRY": -5.3778,
+              "CHANGE_PROMPT": -6.0483,
+              "UPGRADE": -7.0992
+            }
+          }
+        ]
+      },
+      "expected": {
+        "Q2FY26/revenue": "16241.00",
+        "Q1FY26/revenue": "16514.00",
+        "Q2FY25/revenue": "15926.00",
+        "Q2FY26/other_income": "147.00",
+        "Q1FY26/other_income": "201.00",
+        "Q2FY25/other_income": "219.00",
+        "Q2FY26/total_income": "16388.00",
+        "Q1FY26/total_income": "16715.00",
+        "Q2FY25/total_income": "16145.00",
+        "Q2FY26/materials": "5746.00",
+        "Q1FY26/materials": "5467.00",
+        "Q2FY25/materials": "5005.00",
+        "Q2FY26/purchases": "2353.00",
+        "Q1FY26/purchases": "2915.00",
+        "Q2FY25/purchases": "2914.00",
+        "Q2FY26/inventory": "-206.00",
+        "Q1FY26/inventory": "-141.00",
+        "Q2FY25/inventory": "-210.00",
+        "Q2FY26/employees": "750.00",
+        "Q1FY26/employees": "726.00",
+        "Q2FY25/employees": "822.00",
+        "Q2FY26/finance": "129.00",
+        "Q1FY26/finance": "127.00",
+        "Q2FY25/finance": "110.00",
+        "Q2FY26/depreciation": "358.00",
+        "Q1FY26/depreciation": "361.00",
+        "Q2FY25/depreciation": "338.00",
+        "Q2FY26/expenses": "12999.00",
+        "Q1FY26/expenses": "13284.00",
+        "Q2FY25/expenses": "12581.00",
+        "Q2FY26/pbt": "3570.00",
+        "Q1FY26/pbt": "3303.00",
+        "Q2FY25/pbt": "3542.00",
+        "Q2FY26/pat": "2694.00",
+        "Q1FY26/pat": "2768.00",
+        "Q2FY25/pat": "2595.00"
+      }
+    }
+  ],
+  "request_failures": [
+    {
+      "request": "d74ba4b00974d62e8c6aed029a6c9f7bf84387a273db1ce33bf4d59ae37c99dc",
+      "model": "gemini-3.8-flash",
+      "error": "ServerError",
+      "code": 503,
+      "latency_ms": null
+    },
+    {
+      "request": "d74ba4b00974d62e8c6aed029a6c9f7bf84387a273db1ce33bf4d59ae37c99dc",
+      "model": "gemini-3.8-flash",
+      "error": "ServerError",
+      "code": 503,
+      "latency_ms": 6980
+    },
+    {
+      "request": "ccf4be7361b28b51b6a158f85545d61b4654c1b617ce37eb8b5beeee5ca481ea",
+      "model": "gemini-3.8-flash",
+      "error": "ServerError",
+      "code": 504,
+      "latency_ms": 89388
+    },
+    {
+      "request": "d74ba4b00974d62e8c6aed029a6c9f7bf84387a273db1ce33bf4d59ae37c99dc",
+      "model": "gemini-3.8-flash",
+      "error": "ServerError",
+      "code": 504,
+      "latency_ms": 89331
+    }
+  ]
+}

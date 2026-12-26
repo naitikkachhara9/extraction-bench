@@ -18,6 +18,11 @@ st.page_link(
     label="Train a Q-learning agent and inspect its decisions",
     icon=":material/school:",
 )
+st.page_link(
+    "pages/3_Real_filings.py",
+    label="Compare routing decisions on six real quarterly filings",
+    icon=":material/description:",
+)
 upload = st.file_uploader(
     "Compare a local run or inspect the included quarterly results", type=["json"]
 )
