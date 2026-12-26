@@ -55,8 +55,9 @@ with st.sidebar:
     )
     st.divider()
     st.caption(
-        "Synthetic data only. Prices, delays and error rates are assumptions. No paid calls or training."
+        "Synthetic data only. Prices, delays and error rates are assumptions. This exercise uses fixed rules."
     )
+    st.page_link("pages/2_Q_learning.py", label="Next · Train a Q-learning agent")
 
 env = ExtractionEnv()
 obs, info = env.reset(seed=seed)

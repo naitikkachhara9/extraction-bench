@@ -2,7 +2,7 @@
 
 Compare two or more extraction systems against the same document labels. Inspect the exact fields that changed, distinguish broken output from incorrect values, and count failed attempts in cost.
 
-Use Python 3.12. Both the recorded comparison and the synthetic routing lab run offline after installation.
+Use Python 3.12. The recorded comparison, routing lab and Q-learning experiment run offline after installation.
 
 ```bash
 python3.12 -m venv .venv
@@ -15,7 +15,7 @@ python -m streamlit run app.py
 
 ## Routing lab
 
-Open **Routing lab** in the sidebar and act as the policy for one synthetic quarterly statement. Decide whether to accept the result, retry specific fields, change the prompt, use a stronger model or send it to a reviewer. Replay the same document to compare your decisions with two fixed policies. This first phase builds the environment and baselines. It has no trained agent.
+Open **Routing lab** in the sidebar and act as the policy for one synthetic quarterly statement. Decide whether to accept the result, retry specific fields, change the prompt, use a stronger model or send it to a reviewer. Replay the same document to compare your decisions with two fixed policies.
 
 Try seed **5** first. Choose **Targeted retry**, then **Accept**. The retry has a negative reward, yet the two decisions together beat immediate review. [Follow the worked example](ROUTING.md) to see how the reward, costs and hidden answers fit together.
 
@@ -27,6 +27,25 @@ python benchmark.py /tmp/paired-routing.json
 ```
 
 The export needs a new filename. The benchmark scores the last machine output, even for documents sent to review. Use the routing report for correct accepts, incorrect accepts and reviews. All simulated prices, timings and errors are assumptions. The experiment never reads the real filings below.
+
+## Q-learning from scratch
+
+Open **Q learning** in the sidebar. Step through six updates, train the agent and inspect its choices on individual statements. The agent learns which extraction action to take. The underlying model responses are simulated. [Follow the maths and code](Q_LEARNING.md).
+
+```bash
+python train.py --episodes 30000 --seed 42
+python train.py --gamma 0
+```
+
+In a run with training seed 42, all three policies received the same 2,000 held-out synthetic documents. The learned policy spent an extra $11.67 in simulated calls and accepted 59 fewer wrong outputs than the fixed retry rules. The choice depends on how costly a mistake is.
+
+| Policy | Correct accepts | Wrong accepts | Reviews | Simulated model cost | Mean return |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| One pass | 1,299 | 93 | 608 | $16.000 | 3.010 |
+| Retry rules | 1,716 | 100 | 184 | $25.104 | 5.428 |
+| Q-learning | 1,774 | 41 | 185 | $36.774 | 5.965 |
+
+Use `--save new-table.json` to save the table, settings, learning curve and metrics. Use `--export new-attempts.json` for paired test records compatible with `benchmark.py`. Both flags require a new filename.
 
 ## Recorded comparison
 

@@ -58,14 +58,17 @@ def run_episode(env, seed, name, policy):
     }
 
 
-def compare(seed, documents):
+def compare(seed, documents, *, policies=None):
+    """Give every policy the same initial document and first read for each seed."""
     if seed < 0 or documents < 1:
         raise ValueError("Use a non-negative seed and at least one document.")
+    if policies is None:
+        policies = POLICIES
     env = ExtractionEnv()
     rows = [
         run_episode(env, i, name, policy)
         for i in range(seed, seed + documents)
-        for name, policy in POLICIES.items()
+        for name, policy in policies.items()
     ]
     reports = []
     for stats in summarize(rows):

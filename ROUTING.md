@@ -77,4 +77,4 @@ Compare correct accepts, incorrect accepts, reviews, model cost, latency and mea
 
 Each call adds 0–400 ms of simulated variation. No time is spent waiting. Human labor and review time are excluded from the model metrics. The review penalty is a preference expressed in points. Change [Rewards in routing.py](routing.py) to test different preferences. Validation rules are independent of those weights.
 
-The error probabilities, costs and time distributions are hand-set. A policy could learn those assumptions. Before drawing conclusions about real extraction, collect independently labelled documents, measure actual attempts and test on unseen companies and templates. Phase 2 can compare a learned policy with these fixed baselines on fresh seeds.
+The error probabilities, costs and time distributions are hand-set. A policy could learn those assumptions. Before drawing conclusions about real extraction, collect independently labelled documents, measure actual attempts and test on unseen companies and templates. [Phase 2](Q_LEARNING.md) compares a learned policy with these fixed baselines on fresh synthetic seeds.

@@ -13,6 +13,11 @@ st.page_link(
     label="Try the routing lab with a synthetic statement",
     icon=":material/experiment:",
 )
+st.page_link(
+    "pages/2_Q_learning.py",
+    label="Train a Q-learning agent and inspect its decisions",
+    icon=":material/school:",
+)
 upload = st.file_uploader(
     "Compare a local run or inspect the included quarterly results", type=["json"]
 )
