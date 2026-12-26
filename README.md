@@ -2,12 +2,31 @@
 
 Compare two or more extraction systems against the same document labels. Inspect the exact fields that changed, distinguish broken output from incorrect values, and count failed attempts in cost.
 
+Use Python 3.12. Both the recorded comparison and the synthetic routing lab run offline after installation.
+
 ```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements-dev.txt
 python benchmark.py results.json
-python -m streamlit run app.py
 python -m pytest -q
+python -m streamlit run app.py
 ```
+
+## Routing lab
+
+Open **Routing lab** in the sidebar and act as the policy for one synthetic quarterly statement. Decide whether to accept the result, retry specific fields, change the prompt, use a stronger model or send it to a reviewer. Replay the same document to compare your decisions with two fixed policies. This first phase builds the environment and baselines. It has no trained agent.
+
+Try seed **5** first. Choose **Targeted retry**, then **Accept**. The retry has a negative reward, yet the two decisions together beat immediate review. [Follow the worked example](ROUTING.md) to see how the reward, costs and hidden answers fit together.
+
+Run both policies on the same 1,000 synthetic documents and optionally inspect the exported attempts in the original benchmark.
+
+```bash
+python simulate.py --seed 5 --documents 1000 --export /tmp/paired-routing.json
+python benchmark.py /tmp/paired-routing.json
+```
+
+The export needs a new filename. The benchmark scores the last machine output, even for documents sent to review. Use the routing report for correct accepts, incorrect accepts and reviews. All simulated prices, timings and errors are assumptions. The experiment never reads the real filings below.
 
 ## Recorded comparison
 

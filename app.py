@@ -8,6 +8,11 @@ from benchmark import classify, summarize
 st.set_page_config(page_title="Extraction benchmark", layout="wide")
 st.title("Extraction benchmark")
 st.caption("Paired evaluation · final attempt per document · no API calls")
+st.page_link(
+    "pages/1_Routing_lab.py",
+    label="Try the routing lab with a synthetic statement",
+    icon=":material/experiment:",
+)
 upload = st.file_uploader(
     "Compare a local run or inspect the included quarterly results", type=["json"]
 )
